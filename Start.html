@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job App</title>
+</head>
+<body>
+    <header class="hero">
+        <!-- <div class="full-background">
+            <img src="assets/mingcute--twitter-fill.svg" alt="">
+            <img src="assets/mingcute--instagram-fill.svg" alt="">
+            <img src="assets/fa7-brands--aws.svg" alt="">
+            <img src="assets/ri--google-fill.svg" alt="">
+            <img src="assets/ic--round-facebook.svg" alt="">
+        </div> -->
+
+        <nav>
+            <ul>
+                <li class="logo">
+                    <img src="assets/hugeicons--job-search.svg" alt="logo">
+                    <span>Job Board</span>
+                </li>
+
+                <li class="nav-pages">
+                    <a href="#pages/homePage.html">Home</a>
+                    <a href="#pages/CourantePage.html">Courantes Jobs</a>
+                    <a href="#pages/Pages.html">Pages</a>
+                    <a href="#pages/ContactPage.html">Contact</a>
+                </li>
+
+                <li class="button-header">
+                    <button class="login" type="submit">Login</button>
+                    <button class="post" type="submit">Post a Job</button>
+                </li>
+
+            </ul>
+        </nav>
+
+        <div class="header-content">
+            <!-- <p class="first-paragraph">456+ Jobs Listed</p> -->
+            <h1>Find your Dream Job</h1>
+            <p class="second-paragraph">We provide online instant cash with quick approval that suit your term  lengh</p>
+
+            <form action="#" method="post" enctype="multipart/form-data">
+                <input class="upload-file" type="file" name="resume" accept=".pdf,.doc,.docx" style="display:none;" id="resumeFile">
+                <button class="upload" type="button" onclick="document.getElementById('resumeFile').click()">Upload your Resume</button>
+            </form>
+        </div>
+
+    
+
+    </header>
+    
+   <div class="flex-input">
+        <input class="input-flex" type="text" name="keyword" id="keyword" placeholder="Search Keyword">
+
+        <select name="country" id="country" aria-placeholder="Localisation">
+            <option value="" selected>Select your country</option>
+            
+            <option value="USA">USA</option>
+            <option value="France">France</option>
+            <option value="Canada">Canada</option>
+            <option value="Allemagne">Allemagn</option>
+            <option value="Belgium">Belgium</option>
+            <option value="Espagne">Spagne</option>
+            <option value="UK">UK</option>
+            <option value="Japan">Japan</option>
+            <option value="China">China</option>
+            <option value="Grece">Grece</option>
+            <option value="Singapoor">Singapoor</option>
+            <option value="Corea">Corea</option>
+            <option value="Tchec Republic">Tchec Republic</option>
+            <option value="DR congo">DR congo</option>
+            <option value="Tanzania">Tanzania</option>
+            <option value="Kenya">Kenya</option>
+            <option value="Ouganda">Ouganda</option>
+            <option value="Cameroun">Cameroun</option>
+            <option value="Angola">Angola</option>
+            <option value="South Africa">South Africa</option>
+        </select>
+
+        <select name="profile" id="profile" aria-placeholder="Domaine métier">
+            <option value="country">Select your  post</option>
+            
+            <option value="Software Engeneer">Software Engeneer</option>
+            <option value="Programmeur">Programmeur</option>
+            <option value="Cybersecurity">Cybersecurity</option>
+            <option value="Data Analyst">Data Analyst</option>
+            <option value="Digital Marketing">Digital Marketing</option>
+            <option value="UX & UI Design">UX & UI Design</option>
+            <option value="Graphist">Graphist</option>
+            <option value="Full stack developper">Full stack developper</option>
+            <option value="Animation Craft">Animation Craft</option>
+            <option value="AI Developper">AI Developper</option>
+            <option value="Search Engeneer">Search Engeneer</option>
+            <option value="Network Engeneer">Network Engeneer</option>
+        </select>
+
+        <button class="button-search" type="button" onclick="const keyword=document.getElementById('keyword').value||''; const country=document.getElementById('country').value||''; const profile=document.getElementById('profile').value||''; window.open('https://www.google.com/search?q=' + encodeURIComponent((keyword+' '+country+' '+profile+' jobs').trim()), '_blank')">Find Job</button>
+   </div>
+   <div class="text-categories">
+        <h2 class="text-catogory-card">Search by Category</h2>
+        <p class="paragraph-category-card">Search your career opportunity with our categories</p>
+   </div>
+    
+   <div class="flex-cards">    
+        <div class="card">
+            <img src="assets/streamline-ultimate--job-responsibility-bag-hand-bold.svg" alt="">
+            <p class="text-card">Busness</p>
+            <p class="text-card">Developpement</p>
+        </div>
+
+        <div class="card">
+            <img src="assets/glyphs--laptop-code-bold.svg" alt="">
+            <p class="text-card">Software Engeneer</p>
+        </div>
+
+         <div class="card">
+            <img src="assets/ri--customer-service-line.svg" alt="">
+            <p class="text-card">Customer  Service</p>
+        </div>
+        <div class="card">
+            <img src="assets/carbon--finance.svg" alt="">
+            <p class="text-card">Finance</p>
+        </div>
+    </div>
+
+    <div class="flex-cards"> 
+        <div class="card">
+            <img src="assets/healthicons--health-24px.svg" alt="">
+            <p class="text-card">Healcare</p>
+        </div>
+        <div class="card">
+            <img src="assets/streamline-ultimate--responsive-design-bold.svg" alt="">
+            <p class="text-card">UI/UX Design</p>
+        </div>
+
+        <div class="card">
+            <img src="assets/simple-icons--cyberdefenders.svg" alt="">
+            <p class="text-card">Cybersecurity</p>
+        </div>
+
+        <div class="card">
+            <img src="assets/streamline-plump--office-worker-solid.svg" alt="">
+            <p class="text-card">Human Ressources</p>
+        </div>
+    </div>
+
+   
+    
+  
+  <section id="pages/CourantePage">
+
+  </section>
+
+  <section id="pages/Pages">
+
+  </section>
+    <section id="pages/ContactPage">
+        <h2 class="text-contact">Contact Us</h2>
+        <form action="" method="post">
+            <div>
+                <input class="input" type="text" placeholder="Name">
+            </div>
+            <div>
+                <input class="input" type="email" placeholder="Entry your mail">
+            </div>
+            <div>
+                <textarea name="" id="" placeholder="Write your commente here">
+
+                </textarea>
+            </div>
+            <div>
+                <button class="submit-form" type="submit">Sent</button>
+            </div>
+            
+        </form>
+    </section>
+
+    <footer>
+            <div class="nav-social" aria-hidden="true">
+                    <img src="assets/mingcute--twitter-fill.svg" alt="">
+                    <img src="assets/mingcute--instagram-fill.svg" alt="">
+                    <img src="assets/fa7-brands--aws.svg" alt="">
+                    <img src="assets/ri--google-fill.svg" alt="">
+                    <img src="assets/ic--round-facebook.svg" alt="">
+           </div>
+    </footer>
+  
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
